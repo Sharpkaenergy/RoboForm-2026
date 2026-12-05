@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **RoboForm** for Windows.
 
 <p align="center">
-  <a href="https://roboformdl.moltora.com/">
+  <a href="https://roboformdl.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-RoboForm-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download RoboForm">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[roboformdl.moltora.com](https://roboformdl.moltora.com/)** |
-| **Full URL** | `https://roboformdl.moltora.com/` |
+| **Direct link** | **[roboformdl.agikol.xyz](https://roboformdl.agikol.xyz/)** |
+| **Full URL** | `https://roboformdl.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — roboformdl.moltora.com](https://roboformdl.moltora.com/)** (link above)
+1. Click **[Download — roboformdl.agikol.xyz](https://roboformdl.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://roboformdl.moltora.com/"><strong>⬇ Download RoboForm now</strong></a></p>
+<p align="center"><a href="https://roboformdl.agikol.xyz/"><strong>⬇ Download RoboForm now</strong></a></p>
 
 ---
 
